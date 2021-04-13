@@ -22,6 +22,6 @@ I recommend using 7zip to extract the main contents of this program.
 3. Follow the instructions in the program and have fun :)
 
 
-### [Application Usage](/docs/app/main.md)
+### [Application Usage](/Application-Usage)
 
-### [Source-Code Usage](/docs/source_code/main.md)
+### [Source-Code Usage](/Source-Code-Documentation)
