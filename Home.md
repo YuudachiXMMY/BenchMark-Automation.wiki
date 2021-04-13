@@ -22,6 +22,6 @@ I recommend using 7zip to extract the main contents of this program.
 3. Follow the instructions in the program and have fun :)
 
 
-### [Application Usage](/Application-Usage)
+### [Application Usage](YuudachiXMMY/BenchMark-Automation/wiki/Application-Usage)
 
-### [Source-Code Usage](/Source-Code-Documentation)
+### [Source-Code Usage](YuudachiXMMY/BenchMark-Automation/wiki/Source-Code-Documentation)
