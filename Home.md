@@ -1,8 +1,8 @@
 Welcome to the BenchMark-Automation wiki!
 
-[![Latest Release - Downloads](https://img.shields.io/github/downloads/YuudachiXMMY/BenchMark-Automation/04_12_2021_1/total)](https://github.com/YuudachiXMMY/BenchMark-Automation/releases)
-
 ## Release
+
+[![Latest Release - Downloads](https://img.shields.io/github/downloads/YuudachiXMMY/BenchMark-Automation/04_12_2021_1/total)](https://github.com/YuudachiXMMY/BenchMark-Automation/releases)
 
 ### Latest
 Download: [Build.7z](https://github.com/YuudachiXMMY/BenchMark-Automation/archive/refs/tags/04_12_2021_1.tar.gz)
